@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>本草慧通 - 膳食订购</title>
+    <!-- 引入Font Awesome图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- 引入本草慧通CSS -->
+    <link rel="stylesheet" href="bencaohuitong.css">
+    
+</head>
+
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-leaf logo-icon"></i>
+            <div class="logo-text">本草慧通</div>
+        </div>
+
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">首页</a>
+            <a href="health-class.html" class="nav-link">养生课堂</a>
+            <a href="diet-therapy.html" class="nav-link">轻松食疗</a>
+            <a href="expert-consult.html" class="nav-link">专家咨询</a>
+            <a href="meal-order.html" class="nav-link active">膳食订购</a>
+            <a href="profile.html" class="nav-link">个人中心</a>
+        </div>
+
+        <div class="nav-actions">
+            <div class="search-box">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" placeholder="搜索中医知识、课程、专家">
+            </div>
+            <div class="action-icon">
+                <i class="fas fa-comment-medical"></i>
+            </div>
+            <div class="action-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="badge">3</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主内容区 -->
+    <div class="container">
+        <!-- 膳食订购 -->
+        <section id="meal-order" class="page active">
+            <h2 class="section-title">膳食订购</h2>
+
+            <div class="category-tabs">
+                <div class="category-tab active" data-category="成品药膳">成品药膳</div>
+                <div class="category-tab" data-category="食材套餐">食材套餐</div>
+                <div class="category-tab" data-category="时令礼盒">时令礼盒</div>
+                <div class="category-tab" data-category="推荐组合">推荐组合</div>
+            </div>
+
+            <div class="product-grid">
+                <!-- 成品药膳 -->
+                <div class="product-card" data-category="成品药膳">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="十全大补.jpg" alt="十全大补汤套餐" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">成品药膳</span>
+                        <h3 class="product-title">十全大补汤套餐</h3>
+                        <p>传统滋补药膳，补气养血，增强免疫力</p>
+                        <div class="product-price">¥128</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="成品药膳">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="阿胶.jpg" alt="阿胶固元膏" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">成品药膳</span>
+                        <h3 class="product-title">阿胶固元膏</h3>
+                        <p>补血养颜，滋阴润燥，女士滋补佳品</p>
+                        <div class="product-price">¥158</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="成品药膳">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="美容.jpg" alt="美容养颜套餐" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">成品药膳</span>
+                        <h3 class="product-title">美容养颜套餐</h3>
+                        <p>多种养颜食材搭配，焕发光彩肌肤</p>
+                        <div class="product-price">¥188</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="成品药膳">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="人参鸡汤.jpg" alt="人参鸡汤套餐" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">成品药膳</span>
+                        <h3 class="product-title">人参鸡汤套餐</h3>
+                        <p>大补元气，健脾益肺，适合冬季滋补</p>
+                        <div class="product-price">¥228</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="成品药膳">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="芙蓉膏.jpg" alt="茯苓糕" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">成品药膳</span>
+                        <h3 class="product-title">茯苓糕</h3>
+                        <p>健脾宁心，利水渗湿，适合脾虚湿盛者</p>
+                        <div class="product-price">¥88</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="成品药膳">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="莲子粥.jpg" alt="百合莲子粥套餐" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">成品药膳</span>
+                        <h3 class="product-title">百合莲子粥套餐</h3>
+                        <p>润肺止咳，养心安神，适合失眠者</p>
+                        <div class="product-price">¥98</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="成品药膳">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="山楂膏.jpg" alt="山楂膏" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">成品药膳</span>
+                        <h3 class="product-title">山楂膏</h3>
+                        <p>消食化积，行气散瘀，适合消化不良者</p>
+                        <div class="product-price">¥78</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="成品药膳">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="羊肉汤.jpg" alt="当归生姜羊肉汤套餐" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">成品药膳</span>
+                        <h3 class="product-title">当归生姜羊肉汤套餐</h3>
+                        <p>补血活血，散寒止痛，适合虚寒体质者</p>
+                        <div class="product-price">¥168</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+
+                <!-- 食材套餐 -->
+                <div class="product-card" data-category="食材套餐">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="食材1.jpg" alt="夏季祛湿食材包" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">食材套餐</span>
+                        <h3 class="product-title">夏季祛湿食材包</h3>
+                        <p>薏米、红豆、茯苓等，适合湿热体质</p>
+                        <div class="product-price">¥68</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="食材套餐">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="食材2.jpg" alt="健脾养胃食材包" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">食材套餐</span>
+                        <h3 class="product-title">健脾养胃食材包</h3>
+                        <p>山药、莲子、芡实等，调理脾胃功能</p>
+                        <div class="product-price">¥78</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="食材套餐">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="食材3.jpg" alt="养肝食材包" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">食材套餐</span>
+                        <h3 class="product-title">养肝食材包</h3>
+                        <p>枸杞、菊花、桑叶等，养肝明目</p>
+                        <div class="product-price">¥88</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="食材套餐">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="食材4.png" alt="" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">食材套餐</span>
+                        <h3 class="product-title">补肾食材包</h3>
+                        <p>黑豆、黑芝麻、核桃等，补肾固精</p>
+                        <div class="product-price">¥98</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="食材套餐">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="食材5.png" alt="驱寒食材包" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">食材套餐</span>
+                        <h3 class="product-title">驱寒食材包</h3>
+                        <p>生姜、红糖、红枣等，驱寒保暖</p>
+                        <div class="product-price">¥58</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="食材套餐">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="食材6.png" alt="润肺食材包" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">食材套餐</span>
+                        <h3 class="product-title">润肺食材包</h3>
+                        <p>百合、银耳、雪梨等，润肺止咳</p>
+                        <div class="product-price">¥78</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="食材套餐">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="食材7.png" alt="补血食材包" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">食材套餐</span>
+                        <h3 class="product-title">补血食材包</h3>
+                        <p>桂圆、红枣、猪肝等，补血养血</p>
+                        <div class="product-price">¥88</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="食材套餐">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="食材8.png" alt="补气食材包" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">食材套餐</span>
+                        <h3 class="product-title">补气食材包</h3>
+                        <p>黄芪、党参、白术等，补气健脾</p>
+                        <div class="product-price">¥98</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+
+                <!-- 时令礼盒 -->
+                <div class="product-card" data-category="时令礼盒">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="礼盒1.png" alt="夏季养生礼盒" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">时令礼盒</span>
+                        <h3 class="product-title">夏季养生礼盒</h3>
+                        <p>夏季养生必备，清凉解暑又滋补，祛湿健脾</p>
+                        <div class="product-price">¥228</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="时令礼盒">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="礼盒2.png" alt="冬季滋补礼盒" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">时令礼盒</span>
+                        <h3 class="product-title">冬季滋补礼盒</h3>
+                        <p>冬季滋补佳品，驱寒保暖，增强免疫力</p>
+                        <div class="product-price">¥288</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="时令礼盒">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="礼盒3.png" alt="春季养肝礼盒" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">时令礼盒</span>
+                        <h3 class="product-title">春季养肝礼盒</h3>
+                        <p>春季养肝必备，养肝明目，调和气血</p>
+                        <div class="product-price">¥258</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="时令礼盒">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="礼盒4.png" alt="秋季润肺礼盒" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">时令礼盒</span>
+                        <h3 class="product-title">秋季润肺礼盒</h3>
+                        <p>秋季润肺佳品，滋阴润燥，止咳化痰</p>
+                        <div class="product-price">¥268</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="时令礼盒">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="礼盒5.png" alt="中秋养生礼盒" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">时令礼盒</span>
+                        <h3 class="product-title">中秋养生礼盒</h3>
+                        <p>中秋佳节养生必备，滋补身心，团圆安康</p>
+                        <div class="product-price">¥298</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="时令礼盒">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="礼盒6.png" alt="端午养生礼盒" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">时令礼盒</span>
+                        <h3 class="product-title">端午养生礼盒</h3>
+                        <p>端午时节养生必备，驱邪解毒，强身健体</p>
+                        <div class="product-price">¥238</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="时令礼盒">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="礼盒7.png" alt="清明养肝礼盒" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">时令礼盒</span>
+                        <h3 class="product-title">清明养肝礼盒</h3>
+                        <p>清明时节养肝必备，养肝护肝，调和气血</p>
+                        <div class="product-price">¥248</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="时令礼盒">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="礼盒8.png" alt="重阳滋补礼盒" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">时令礼盒</span>
+                        <h3 class="product-title">重阳滋补礼盒</h3>
+                        <p>重阳佳节滋补佳品，益寿延年，强身健体</p>
+                        <div class="product-price">¥278</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+
+                <!-- 推荐组合 -->
+                <div class="product-card" data-category="推荐组合">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="组合1.png" alt="经典滋补组合" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">推荐组合</span>
+                        <h3 class="product-title">经典滋补组合</h3>
+                        <p>包含多种经典滋补食材，全面调理身体</p>
+                        <div class="product-price">¥328</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="推荐组合">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="组合2.png" alt="美容养颜组合" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">推荐组合</span>
+                        <h3 class="product-title">美容养颜组合</h3>
+                        <p>多种养颜食材搭配，焕发光彩肌肤</p>
+                        <div class="product-price">¥358</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="推荐组合">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="组合3.png" alt="" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">推荐组合</span>
+                        <h3 class="product-title">益智健脑组合</h3>
+                        <p>富含多种益智食材，增强记忆力</p>
+                        <div class="product-price">¥388</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="推荐组合">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="组合4.png" alt="增强免疫力组合" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">推荐组合</span>
+                        <h3 class="product-title">增强免疫力组合</h3>
+                        <p>多种增强免疫力食材，提高身体抵抗力</p>
+                        <div class="product-price">¥428</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="推荐组合">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="组合5.png" alt="绿色养生组合" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">推荐组合</span>
+                        <h3 class="product-title">绿色养生组合</h3>
+                        <p>选用多种绿色有机食材，健康养生</p>
+                        <div class="product-price">¥368</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="推荐组合">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="组合6.png" alt="水果养生组合" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">推荐组合</span>
+                        <h3 class="product-title">水果养生组合</h3>
+                        <p>多种新鲜水果搭配，补充维生素</p>
+                        <div class="product-price">¥338</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="推荐组合">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="组合7.png" alt="蔬菜养生组合" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">推荐组合</span>
+                        <h3 class="product-title">蔬菜养生组合</h3>
+                        <p>多种新鲜蔬菜搭配，营养均衡</p>
+                        <div class="product-price">¥348</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="推荐组合">
+                    <div class="product-img" style="height: 180px; overflow: hidden;">
+                        <img src="组合8.png" alt="养生茶组合" class="product-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-type">推荐组合</span>
+                        <h3 class="product-title">养生茶组合</h3>
+                        <p>多种养生茶搭配，调理身心</p>
+                        <div class="product-price">¥378</div>
+                        <button class="add-to-cart">加入购物车</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">本草慧通</div>
+                <p class="footer-about">
+                    本草慧通致力于将传统中医智慧与现代科技相结合，为用户提供专业、便捷、个性化的中医健康服务。我们汇聚名老中医资源，打造全方位健康管理平台。
+                </p>
+                <p>© 2023 本草慧通 版权所有</p>
+                <p>备案号：京ICP备12345678号-1</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>快捷链接</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 关于我们</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 联系我们</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 用户协议</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 隐私政策</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 加入我们</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="contact-item">
+                    <i class="fas fa-phone contact-icon"></i>
+                    <span>客服热线：400-123-4567</span>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    <span>邮箱：service@bencaohuitong.com</span>
+                </div>
+
+                <div class="qrcode-container">
+                    <div class="qrcode">
+                        <div class="qrcode-img">微信公众号</div>
+                        <div class="qrcode-label">扫码关注</div>
+                    </div>
+
+                    <div class="qrcode">
+                        <div class="qrcode-img">小程序码</div>
+                        <div class="qrcode-label">小程序体验</div>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-weixin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-weibo"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-qq"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>本网站提供的内容仅供参考，不能替代专业医疗建议。如有健康问题，请咨询专业医师。</p>
+        </div>
+    </footer>
+
+    <!-- 引入本草慧通JS -->
+    <script src="bencaohuitong.js"></script>
+</body>
+</html>

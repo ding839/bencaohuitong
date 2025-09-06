@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>本草慧通 - 中医健康服务平台</title>
+    <!-- 引入Font Awesome图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- 引入本草慧通CSS -->
+    <link rel="stylesheet" href="bencaohuitong.css">
+
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-leaf logo-icon"></i>
+            <div class="logo-text">本草慧通</div>
+        </div>
+        
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        
+        <div class="nav-links">
+            <a href="index.html" class="nav-link active">首页</a>
+            <a href="health-class.html" class="nav-link">养生课堂</a>
+            <a href="diet-therapy.html" class="nav-link">轻松食疗</a>
+            <a href="expert-consult.html" class="nav-link">专家咨询</a>
+            <a href="meal-order.html" class="nav-link">膳食订购</a>
+            <a href="profile.html" class="nav-link">个人中心</a>
+        </div>
+        
+        <div class="nav-actions">
+            <div class="search-box">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" placeholder="搜索中医知识、课程、专家">
+            </div>
+            <div class="action-icon">
+                <i class="fas fa-comment-medical"></i>
+            </div>
+            <div class="action-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="badge">3</span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- 主内容区 -->
+    <div class="container">
+        <!-- 首页 -->
+        <section id="home-page">
+            <!-- 轮播Banner -->
+            <div class="banner">
+                <!-- 第一张图片：降低透明度（从0.85降低到0.3） -->
+                <div class="banner-slide active" style="background: linear-gradient(135deg, rgba(76,175,80,0.3), rgba(139,195,74,0.3)), url('a.png');">
+                    <div class="banner-content">
+                        <h1 class="banner-title">把脉云端，守护健康每一刻</h1>
+                        <p class="banner-subtitle">AI智能问诊 + 名老中医在线咨询，为您提供专业中医健康服务</p>
+                        <button class="banner-button">立即体验</button>
+                    </div>
+                </div>
+                
+                <!-- 第二张图片：降低透明度（从0.85降低到0.3） -->
+                <div class="banner-slide" style="background: linear-gradient(135deg, rgba(255,152,0,0.3), rgba(255,193,7,0.3)), url('b.png');">
+                    <div class="banner-content">
+                        <h1 class="banner-title">传承中医智慧，乐享健康生活</h1>
+                        <p class="banner-subtitle">专业养生课程、应季食疗方案，定制您的健康计划</p>
+                        <button class="banner-button">了解详情</button>
+                    </div>
+                </div>
+                
+                <!-- 第三张图片：完全移除渐变，只保留图片 -->
+                <div class="banner-slide" style="background: url('https://ding839.github.io/ding839.github.io/c.png');">
+                    <div class="banner-content">
+                        <h1 class="banner-title">药食同源，健康美味两不误</h1>
+                        <p class="banner-subtitle">精选药膳食材，专业配方，健康配送到家</p>
+                        <button class="banner-button">查看菜单</button>
+                    </div>
+                </div>
+                
+                <div class="banner-dots">
+                    <div class="banner-dot active" data-slide="0"></div>
+                    <div class="banner-dot" data-slide="1"></div>
+                    <div class="banner-dot" data-slide="2"></div>
+                </div>
+                <div class="banner-prev"><i class="fas fa-chevron-left"></i></div>
+                <div class="banner-next"><i class="fas fa-chevron-right"></i></div>
+            </div>
+            
+            <!-- 功能区 -->
+            <h2 class="section-title">核心功能</h2>
+            <div class="features">
+                <a href="health-class.html" class="feature-card">
+                    <i class="fas fa-book-open feature-icon"></i>
+                    <h3 class="feature-title">养生课堂</h3>
+                    <p class="feature-desc">系统学习中医养生知识，掌握健康生活方式</p>
+                </a>
+                
+                <a href="diet-therapy.html" class="feature-card">
+                    <i class="fas fa-utensils feature-icon"></i>
+                    <h3 class="feature-title">轻松食疗</h3>
+                    <p class="feature-desc">根据体质定制食疗方案，食补养生更健康</p>
+                </a>
+                
+                <a href="expert-consult.html" class="feature-card">
+                    <i class="fas fa-user-md feature-icon"></i>
+                    <h3 class="feature-title">专家咨询</h3>
+                    <p class="feature-desc">名老中医在线问诊，专业调理方案</p>
+                </a>
+                
+                <a href="meal-order.html" class="feature-card">
+                    <i class="fas fa-shopping-basket feature-icon"></i>
+                    <h3 class="feature-title">膳食订购</h3>
+                    <p class="feature-desc">精选药膳食材，健康配送到家</p>
+                </a>
+            </div>
+            
+            <!-- 推荐内容区 -->
+            <h2 class="section-title">今日推荐</h2>
+            <div class="recommendations">
+                <!-- 热门养生课程 -->
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-fire"></i>
+                        热门养生课程
+                    </div>
+                    <div class="card-body">
+                        <div class="item">
+                            <div class="item-img">
+                                <i class="fas fa-yin-yang"></i>
+                            </div>
+                            <div class="item-info">
+                                <h4 class="item-title">八段锦完整教学</h4>
+                                <p class="item-desc">传统养生功法，强身健体，延年益寿</p>
+                                <div class="item-meta">
+                                    <span>张教授</span>
+                                    <span>播放量: 12.3万</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="item">
+                            <div class="item-img">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <div class="item-info">
+                                <h4 class="item-title">三高调理专题</h4>
+                                <p class="item-desc">中医视角解析高血压、高血糖、高血脂的调理方法</p>
+                                <div class="item-meta">
+                                    <span>李医师</span>
+                                    <span>播放量: 8.7万</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="item">
+                            <div class="item-img">
+                                <i class="fas fa-bed"></i>
+                            </div>
+                            <div class="item-info">
+                                <h4 class="item-title">失眠调理指南</h4>
+                                <p class="item-desc">告别失眠困扰，中医助您一夜好眠</p>
+                                <div class="item-meta">
+                                    <span>王主任</span>
+                                    <span>播放量: 6.5万</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 轻松食疗方 -->
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-cloud-sun"></i>
+                        夏季祛湿食谱
+                    </div>
+                    <div class="card-body">
+                        <div class="item">
+                            <div class="item-img">
+                                <i class="fas fa-mortar-pestle"></i>
+                            </div>
+                            <div class="item-info">
+                                <h4 class="item-title">薏米红豆粥</h4>
+                                <p class="item-desc">健脾祛湿，利水消肿，适合湿热体质</p>
+                                <div class="item-meta">
+                                    <span>制作: 35分钟</span>
+                                    <span>难度: 简单</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="item">
+                            <div class="item-img">
+                                <i class="fas fa-carrot"></i>
+                            </div>
+                            <div class="item-info">
+                                <h4 class="item-title">冬瓜老鸭汤</h4>
+                                <p class="item-desc">清热解暑，滋阴养胃，夏季养生佳品</p>
+                                <div class="item-meta">
+                                    <span>制作: 1.5小时</span>
+                                    <span>难度: 中等</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="item">
+                            <div class="item-img">
+                                <i class="fas fa-seedling"></i>
+                            </div>
+                            <div class="item-info">
+                                <h4 class="item-title">荷叶薏米茶</h4>
+                                <p class="item-desc">清暑利湿，健脾升阳，办公室养生茶</p>
+                                <div class="item-meta">
+                                    <span>制作: 15分钟</span>
+                                    <span>难度: 简单</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 专家推荐 -->
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-star"></i>
+                        名医在线
+                    </div>
+                    <div class="card-body">
+                        <div class="item">
+                            <div class="item-img">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <div class="item-info">
+                                <h4 class="item-title">张仲景 主任医师</h4>
+                                <p class="item-desc">擅长：脾胃病、消化系统疾病</p>
+                                <div class="item-meta">
+                                    <span>问诊费: ¥198</span>
+                                    <span>
+                                        <i class="fas fa-circle status-online"></i>
+                                        在线
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="item">
+                            <div class="item-img">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <div class="item-info">
+                                <h4 class="item-title">李时珍 教授</h4>
+                                <p class="item-desc">擅长：中药调理、亚健康管理</p>
+                                <div class="item-meta">
+                                    <span>问诊费: ¥268</span>
+                                    <span>
+                                        <i class="fas fa-circle status-online"></i>
+                                        在线
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="item">
+                            <div class="item-img">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <div class="item-info">
+                                <h4 class="item-title">王清任 副主任医师</h4>
+                                <p class="item-desc">擅长：妇科疾病、内分泌调理</p>
+                                <div class="item-meta">
+                                    <span>问诊费: ¥168</span>
+                                    <span>
+                                        <i class="fas fa-circle status-offline"></i>
+                                        离线
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">本草慧通</div>
+                <p class="footer-about">
+                    速康云中医致力于将传统中医智慧与现代科技相结合，为用户提供专业、便捷、个性化的中医健康服务。我们汇聚名老中医资源，打造全方位健康管理平台。
+                </p>
+                <p>© 2023 本草慧通 版权所有</p>
+                <p>备案号：京ICP备12345678号-1</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>快捷链接</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 关于我们</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 联系我们</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 用户协议</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 隐私政策</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 加入我们</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="contact-item">
+                    <i class="fas fa-phone contact-icon"></i>
+                    <span>客服热线：400-123-4567</span>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    <span>邮箱：service@bencaohuitong.com</span>
+                </div>
+                
+                <div class="qrcode-container">
+                    <div class="qrcode">
+                        <div class="qrcode-img">微信公众号</div>
+                        <div class="qrcode-label">扫码关注</div>
+                    </div>
+                    
+                    <div class="qrcode">
+                        <div class="qrcode-img">小程序码</div>
+                        <div class="qrcode-label">小程序体验</div>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-weixin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-weibo"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-qq"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>本网站提供的内容仅供参考，不能替代专业医疗建议。如有健康问题，请咨询专业医师。</p>
+        </div>
+    </footer>
+
+    <!-- 引入Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- 引入本草慧通JS -->
+    <script src="bencaohuitong.js"></script>
+</body>
+</html>

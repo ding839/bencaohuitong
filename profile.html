@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人中心 - 本草慧通中医健康服务平台</title>
+    <!-- 引入Font Awesome图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- 引入本草慧通CSS -->
+    <link rel="stylesheet" href="bencaohuitong.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-leaf logo-icon"></i>
+            <div class="logo-text">本草慧通</div>
+        </div>
+        
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        
+       <div class="nav-links">
+    <a href="index.html" class="nav-link">首页</a>
+    <a href="health-class.html" class="nav-link">养生课堂</a>
+    <a href="diet-therapy.html" class="nav-link">轻松食疗</a>
+    <a href="expert-consult.html" class="nav-link">专家咨询</a>
+    <a href="meal-order.html" class="nav-link">膳食订购</a>
+    <a href="profile.html" class="nav-link active">个人中心</a>
+</div>
+        
+        <div class="nav-actions">
+            <div class="search-box">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" placeholder="搜索中医知识、课程、专家">
+            </div>
+            <div class="action-icon">
+                <i class="fas fa-comment-medical"></i>
+            </div>
+            <div class="action-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="badge">3</span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- 主内容区 -->
+    <div class="container">
+        <!-- 个人中心 -->
+        <section id="profile" class="page active">
+            <div class="profile-header">
+                <div class="avatar">
+                    <i class="fas fa-user"></i>
+                    <div class="avatar-edit">更换头像</div>
+                </div>
+                <div class="profile-info">
+                    <h2 class="profile-name">张健康</h2>
+                    <div class="profile-badge">黄金会员</div>
+                    <p>上次体质测试: 平和质 (2023-06-10)</p>
+                    
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <div class="stat-value">86</div>
+                            <div class="stat-label">健康积分</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">12</div>
+                            <div class="stat-label">学习课程</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">8</div>
+                            <div class="stat-label">问诊记录</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <h2 class="section-title">我的健康中心</h2>
+            
+            <div class="profile-features">
+                <div class="feature-item">
+                    <i class="fas fa-book"></i>
+                    <h3>我的课程</h3>
+                    <p>已购/收藏的养生课堂内容</p>
+                </div>
+                
+                <div class="feature-item">
+                    <i class="fas fa-stethoscope"></i>
+                    <h3>我的问诊</h3>
+                    <p>历史咨询记录、专家方案</p>
+                </div>
+                
+                <div class="feature-item">
+                    <i class="fas fa-receipt"></i>
+                    <h3>我的订单</h3>
+                    <p>膳食订购订单管理</p>
+                </div>
+                
+                <div class="feature-item">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>体质记录</h3>
+                    <p>历次测试结果对比分析</p>
+                </div>
+                
+                <div class="feature-item">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>健康档案</h3>
+                    <p>全面健康数据管理</p>
+                </div>
+                
+                <div class="feature-item">
+                    <i class="fas fa-cog"></i>
+                    <h3>设置中心</h3>
+                    <p>账号与系统设置</p>
+                </div>
+            </div>
+            
+            <h2 class="section-title">健康数据趋势</h2>
+            <div class="card">
+                <div class="card-header">
+                    <i class="fas fa-chart-bar"></i>
+                    近6个月健康指标变化
+                </div>
+                <div class="card-body">
+                    <canvas id="healthChart" height="250"></canvas>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">本草慧通</div>
+                <p class="footer-about">
+                    速康云中医致力于将传统中医智慧与现代科技相结合，为用户提供专业、便捷、个性化的中医健康服务。我们汇聚名老中医资源，打造全方位健康管理平台。
+                </p>
+                <p>© 2023 本草慧通 版权所有</p>
+                <p>备案号：京ICP备12345678号-1</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>快捷链接</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 关于我们</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 联系我们</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 用户协议</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 隐私政策</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 加入我们</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="contact-item">
+                    <i class="fas fa-phone contact-icon"></i>
+                    <span>客服热线：400-123-4567</span>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    <span>邮箱：service@bencaohuitong.com</span>
+                </div>
+                
+                <div class="qrcode-container">
+                    <div class="qrcode">
+                        <div class="qrcode-img">微信公众号</div>
+                        <div class="qrcode-label">扫码关注</div>
+                    </div>
+                    
+                    <div class="qrcode">
+                        <div class="qrcode-img">小程序码</div>
+                        <div class="qrcode-label">小程序体验</div>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-weixin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-weibo"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-qq"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>本网站提供的内容仅供参考，不能替代专业医疗建议。如有健康问题，请咨询专业医师。</p>
+        </div>
+    </footer>
+
+    <!-- 引入Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- 引入本草慧通JS -->
+    <script src="bencaohuitong.js"></script>
+</body>
+</html>

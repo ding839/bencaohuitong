@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>本草慧通 - 轻松食疗</title>
+    <!-- 引入Font Awesome图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- 引入本草慧通CSS -->
+    <link rel="stylesheet" href="bencaohuitong.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-leaf logo-icon"></i>
+            <div class="logo-text">本草慧通</div>
+        </div>
+        
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">首页</a>
+            <a href="health-class.html" class="nav-link">养生课堂</a>
+            <a href="diet-therapy.html" class="nav-link active">轻松食疗</a>
+            <a href="expert-consult.html" class="nav-link">专家咨询</a>
+            <a href="meal-order.html" class="nav-link">膳食订购</a>
+            <a href="profile.html" class="nav-link">个人中心</a>
+        </div>
+        
+        <div class="nav-actions">
+            <div class="search-box">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" placeholder="搜索中医知识、课程、专家">
+            </div>
+            <div class="action-icon">
+                <i class="fas fa-comment-medical"></i>
+            </div>
+            <div class="action-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="badge">3</span>
+            </div>
+        </div>
+    </nav>
+    <!-- 主内容区 -->
+    <div class="container">
+        <!-- 轻松食疗 -->
+        <section id="diet-therapy" class="page active">
+            <h2 class="section-title">轻松食疗</h2>
+            
+            <div class="diet-test">
+                <div class="test-content">
+                    <h3><i class="fas fa-stethoscope"></i> 中医九型体质测试</h3>
+                    <p>根据《中医体质分类与判定》标准，通过15道科学测试题，了解您的体质类型，获取个性化食疗方案</p>
+                </div>
+                <button class="test-button">开始体质测试</button>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <i class="fas fa-cloud-sun"></i>
+                    夏季祛湿食疗方案
+                </div>
+                <div class="card-body">
+                    <p>夏季湿气重，易导致身体困倦、食欲不振。根据您的体质（平和质），我们推荐以下祛湿食疗方案：</p>
+                    
+                    <div class="recipe-container">
+                        <div class="recipe-video">
+                            <!-- 使用相对路径引用图片，根据HTML文件所在位置调整 -->
+                            <img src="food.png" alt="薏米红豆粥" width="550" height="300">
+                        </div>
+                        <div class="recipe-steps">
+                            <h3>薏米红豆粥</h3>
+                            <p>功效：健脾祛湿，利水消肿，适合湿热体质</p>
+                            
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <strong>准备材料：</strong> 薏米50克，红豆50克，粳米100克，冰糖适量
+                                </div>
+                            </div>
+                            
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <strong>处理食材：</strong> 薏米和红豆提前浸泡2小时，粳米洗净备用
+                                </div>
+                            </div>
+                            
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <strong>烹饪方法：</strong> 将所有材料放入锅中，加水煮沸后转小火慢炖1小时，加入冰糖调味即可
+                                </div>
+                            </div>
+                            
+                            <div class="step">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <strong>中医原理：</strong> 薏米性凉，味甘淡，入脾、肺、肾经，具有利水渗湿、健脾止泻的功效。红豆性平，味甘酸，有利水消肿、解毒排脓的作用。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="add-to-cart">订购食材套餐</button>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <i class="fas fa-chart-line"></i>
+                    体质调理方案
+                </div>
+                <div class="card-body">
+                    <p>根据您的体质测试结果（平和质），我们为您定制以下调理方案：</p>
+                    
+                    <div class="features">
+                        <div class="feature-card">
+                            <i class="fas fa-utensils feature-icon"></i>
+                            <h3 class="feature-title">饮食建议</h3>
+                            <p>饮食多样化，避免偏食。夏季可适量增加薏米、绿豆、冬瓜等祛湿食物。</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <i class="fas fa-running feature-icon"></i>
+                            <h3 class="feature-title">运动建议</h3>
+                            <p>保持适度运动，如散步、太极拳、八段锦等，每周3 - 5次，每次30分钟。</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <i class="fas fa-bed feature-icon"></i>
+                            <h3 class="feature-title">作息建议</h3>
+                            <p>保证充足睡眠，夏季可适当午休，避免熬夜。</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <i class="fas fa-heart feature-icon"></i>
+                            <h3 class="feature-title">情绪管理</h3>
+                            <p>保持心情舒畅，避免过度思虑，可尝试冥想、听音乐等方式放松。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">本草慧通</div>
+                <p class="footer-about">
+                    速康云中医致力于将传统中医智慧与现代科技相结合，为用户提供专业、便捷、个性化的中医健康服务。我们汇聚名老中医资源，打造全方位健康管理平台。
+                </p>
+                <p>© 2023 本草慧通 版权所有</p>
+                <p>备案号：京ICP备12345678号-1</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>快捷链接</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 关于我们</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 联系我们</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 用户协议</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 隐私政策</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 加入我们</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="contact-item">
+                    <i class="fas fa-phone contact-icon"></i>
+                    <span>客服热线：400-123-4567</span>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    <span>邮箱：service@bencaohuitong.com</span>
+                </div>
+                
+                <div class="qrcode-container">
+                    <div class="qrcode">
+                        <div class="qrcode-img">微信公众号</div>
+                        <div class="qrcode-label">扫码关注</div>
+                    </div>
+                    
+                    <div class="qrcode">
+                        <div class="qrcode-img">小程序码</div>
+                        <div class="qrcode-label">小程序体验</div>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-weixin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-weibo"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-qq"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>本网站提供的内容仅供参考，不能替代专业医疗建议。如有健康问题，请咨询专业医师。</p>
+        </div>
+    </footer>
+    <!-- 引入Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- 引入本草慧通JS -->
+    <script src="bencaohuitong.js"></script>
+</body>
+</html>

@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>本草慧通 - 养生课堂</title>
+    <!-- 引入Font Awesome图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- 引入本草慧通CSS -->
+    <link rel="stylesheet" href="bencaohuitong.css">
+</head>
+<body>
+    <!-- 导航栏（与其他页面一致） -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-leaf logo-icon"></i>
+            <div class="logo-text">本草慧通</div>
+        </div>
+        
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">首页</a>
+            <a href="health-class.html" class="nav-link active">养生课堂</a>
+            <a href="diet-therapy.html" class="nav-link">轻松食疗</a>
+            <a href="expert-consult.html" class="nav-link">专家咨询</a>
+            <a href="meal-order.html" class="nav-link">膳食订购</a>
+            <a href="profile.html" class="nav-link">个人中心</a>
+        </div>
+        
+        <div class="nav-actions">
+            <div class="search-box">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" placeholder="搜索中医知识、课程、专家">
+            </div>
+            <div class="action-icon">
+                <i class="fas fa-comment-medical"></i>
+            </div>
+            <div class="action-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="badge">3</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主内容区 -->
+    <div class="container">
+        <!-- 养生课堂 -->
+        <section id="health-class" class="page active">
+            <h2 class="section-title">养生课堂</h2>
+            
+            <div class="category-tabs">
+                <div class="category-tab active" data-category="全部课程">全部课程</div>
+                <div class="category-tab" data-category="基础理论">基础理论</div>
+                <div class="category-tab" data-category="技法实操">技法实操</div>
+                <div class="category-tab dropdown relative" data-category="专题系列">
+                    专题系列
+                    <i class="fas fa-chevron-down dropdown-icon"></i>
+                    <div class="dropdown-menu absolute top-full left-0 mt-1 z-10">
+                        <div class="dropdown-item" data-category="职场人群">职场人群</div>
+                        <div class="dropdown-item" data-category="孕产妇">孕产妇</div>
+                        <div class="dropdown-item" data-category="中老年">中老年</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="course-grid">
+                <!-- 基础理论课程 -->
+                <div class="course-card" data-category="全部课程 基础理论">
+                    <div class="course-img">
+                        <img src="阴阳五行.avif" alt="中医基础理论">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">中医基础理论 - 阴阳五行</h3>
+                        <p class="course-desc">学习中医最基础的阴阳五行理论，理解中医思维方式</p>
+                        <div class="course-meta">
+                            <div class="course-author">王教授</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 15.2万</span>
+                                <span><i class="fas fa-clock"></i> 60分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 基础理论">
+                    <div class="course-img">
+                        <img src="中医诊断学.avif" alt="中医诊断学">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">中医诊断学入门 - 四诊合参</h3>
+                        <p class="course-desc">学习望、闻、问、切四种中医诊断方法</p>
+                        <div class="course-meta">
+                            <div class="course-author">李医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 12.7万</span>
+                                <span><i class="fas fa-clock"></i> 55分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 基础理论">
+                    <div class="course-img">
+                        <img src="中药识别.avif" alt="中药知识">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">常用中药材识别与应用</h3>
+                        <p class="course-desc">认识日常生活中常见的中药材及其功效和用法</p>
+                        <div class="course-meta">
+                            <div class="course-author">赵药师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 9.3万</span>
+                                <span><i class="fas fa-clock"></i> 70分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 基础理论">
+                    <div class="course-img">
+                        <img src="藏象.avif" alt="中医藏象学说">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">中医藏象学说 - 五脏六腑</h3>
+                        <p class="course-desc">深入理解中医对人体脏腑功能和相互关系的认识</p>
+                        <div class="course-meta">
+                            <div class="course-author">张教授</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 8.6万</span>
+                                <span><i class="fas fa-clock"></i> 58分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 基础理论">
+                    <div class="course-img">
+                        <img src="中医病因学说.avif" alt="中医病因学">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">中医病因学 - 六淫与七情</h3>
+                        <p class="course-desc">学习中医对疾病成因的认识和分类</p>
+                        <div class="course-meta">
+                            <div class="course-author">刘医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 7.4万</span>
+                                <span><i class="fas fa-clock"></i> 50分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 基础理论">
+                    <div class="course-img">
+                        <img src="中医经络学说基础.avif" alt="中医经络学">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">中医经络学基础</h3>
+                        <p class="course-desc">了解中医经络系统的组成和功能</p>
+                        <div class="course-meta">
+                            <div class="course-author">孙医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 6.9万</span>
+                                <span><i class="fas fa-clock"></i> 45分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 技法实操课程 -->
+                <div class="course-card" data-category="全部课程 技法实操">
+                    <div class="course-img">
+                        <img src="针灸.avif" alt="针灸入门">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">针灸入门 - 常用穴位与针法</h3>
+                        <p class="course-desc">学习常见穴位的定位和基本的针灸操作手法</p>
+                        <div class="course-meta">
+                            <div class="course-author">陈医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 8.5万</span>
+                                <span><i class="fas fa-clock"></i> 65分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 技法实操">
+                    <div class="course-img">
+                        <img src="推拿按摩.avif" alt="推拿按摩">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">家庭推拿按摩 - 常见病调理</h3>
+                        <p class="course-desc">学习常见疾病的家庭推拿按摩方法，简单易学</p>
+                        <div class="course-meta">
+                            <div class="course-author">孙医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 11.8万</span>
+                                <span><i class="fas fa-clock"></i> 50分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 技法实操">
+                    <div class="course-img">
+                        <img src="艾灸.avif" alt="艾灸疗法">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">艾灸疗法 - 温通经络</h3>
+                        <p class="course-desc">学习艾灸的操作方法和常见病症的艾灸治疗</p>
+                        <div class="course-meta">
+                            <div class="course-author">周医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 7.9万</span>
+                                <span><i class="fas fa-clock"></i> 45分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 技法实操">
+                    <div class="course-img">
+                        <img src="拔罐疗法.avif" alt="拔罐疗法">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">拔罐疗法 - 疏通气血</h3>
+                        <p class="course-desc">学习拔罐的操作技巧和常见病症的拔罐治疗</p>
+                        <div class="course-meta">
+                            <div class="course-author">吴医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 7.2万</span>
+                                <span><i class="fas fa-clock"></i> 40分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 技法实操">
+                    <div class="course-img">
+                        <img src="刮痧疗法.webp" alt="刮痧疗法">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">刮痧疗法 - 排毒养颜</h3>
+                        <p class="course-desc">学习刮痧的操作方法和注意事项</p>
+                        <div class="course-meta">
+                            <div class="course-author">郑医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 6.5万</span>
+                                <span><i class="fas fa-clock"></i> 35分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 技法实操">
+                    <div class="course-img">
+                        <img src="耳穴.avif" alt="耳穴疗法">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">耳穴疗法 - 简易保健法</h3>
+                        <p class="course-desc">学习通过刺激耳穴来调理身体的方法</p>
+                        <div class="course-meta">
+                            <div class="course-author">钱医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 5.8万</span>
+                                <span><i class="fas fa-clock"></i> 30分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 职场人群课程 -->
+                <div class="course-card" data-category="全部课程 专题系列 职场人群">
+                    <div class="course-img">
+                        <img src="办公室久坐族养生指南.avif" alt="办公室养生">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">办公室久坐族养生指南</h3>
+                        <p class="course-desc">缓解颈椎疼痛、改善视力的办公室养生技巧</p>
+                        <div class="course-meta">
+                            <div class="course-author">王医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 6.8万</span>
+                                <span><i class="fas fa-clock"></i> 35分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 职场人群">
+                    <div class="course-img">
+                        <img src="职场压力管理与情绪调节.avif" alt="压力管理">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">职场压力管理与情绪调节</h3>
+                        <p class="course-desc">运用中医理念进行职场压力管理和情绪调节</p>
+                        <div class="course-meta">
+                            <div class="course-author">刘心理咨询师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 5.3万</span>
+                                <span><i class="fas fa-clock"></i> 40分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 职场人群">
+                    <div class="course-img">
+                        <img src="熬夜后的身体恢复与调理.avif" alt="熬夜恢复">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">熬夜后的身体恢复与调理</h3>
+                        <p class="course-desc">针对熬夜人群的中医调理方法和饮食建议</p>
+                        <div class="course-meta">
+                            <div class="course-author">陈营养师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 4.7万</span>
+                                <span><i class="fas fa-clock"></i> 30分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 职场人群">
+                    <div class="course-img">
+                        <img src="电脑族护眼养生法.avif" alt="电脑族护眼">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">电脑族护眼养生法</h3>
+                        <p class="course-desc">预防和缓解视疲劳的中医方法和眼保健操</p>
+                        <div class="course-meta">
+                            <div class="course-author">杨医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 5.9万</span>
+                                <span><i class="fas fa-clock"></i> 25分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 职场人群">
+                    <div class="course-img">
+                        <img src="职场人士的健康饮食策略.avif" alt="职场饮食">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">职场人士的健康饮食策略</h3>
+                        <p class="course-desc">针对职场人士的饮食特点和营养需求的建议</p>
+                        <div class="course-meta">
+                            <div class="course-author">赵营养师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 4.5万</span>
+                                <span><i class="fas fa-clock"></i> 35分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 职场人群">
+                    <div class="course-img">
+                        <img src="办公室微运动 - 随时随地锻炼身体.avif" alt="职场运动">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">办公室微运动 - 随时随地锻炼身体</h3>
+                        <p class="course-desc">适合办公室环境的简单运动和拉伸动作</p>
+                        <div class="course-meta">
+                            <div class="course-author">孙教练</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 4.2万</span>
+                                <span><i class="fas fa-clock"></i> 20分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 孕产妇课程 -->
+                <div class="course-card" data-category="全部课程 专题系列 孕产妇">
+                    <div class="course-img">
+                        <img src="孕期中医养生与调理.avif" alt="孕期养生">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">孕期中医养生与调理</h3>
+                        <p class="course-desc">孕期各阶段的中医饮食与生活方式指导</p>
+                        <div class="course-meta">
+                            <div class="course-author">刘医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 9.5万</span>
+                                <span><i class="fas fa-clock"></i> 48分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 孕产妇">
+                    <div class="course-img">
+                        <img src="产后中医恢复与调养.avif" alt="产后恢复">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">产后中医恢复与调养</h3>
+                        <p class="course-desc">产后身体恢复的中医方法和药膳调理</p>
+                        <div class="course-meta">
+                            <div class="course-author">杨医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 8.2万</span>
+                                <span><i class="fas fa-clock"></i> 52分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 孕产妇">
+                    <div class="course-img">
+                        <img src="产后情绪管理与抑郁预防.avif" alt="产后抑郁">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">产后情绪管理与抑郁预防</h3>
+                        <p class="course-desc">产后情绪波动的中医调理和心理疏导方法</p>
+                        <div class="course-meta">
+                            <div class="course-author">吴心理咨询师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 6.1万</span>
+                                <span><i class="fas fa-clock"></i> 45分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 孕产妇">
+                    <div class="course-img">
+                        <img src="孕期安全运动指南.avif" alt="孕期运动">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">孕期安全运动指南</h3>
+                        <p class="course-desc">适合孕妇的中医养生运动和注意事项</p>
+                        <div class="course-meta">
+                            <div class="course-author">郑教练</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 7.3万</span>
+                                <span><i class="fas fa-clock"></i> 35分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 孕产妇">
+                    <div class="course-img">
+                        <img src="中医视角下的胎教知识.avif" alt="胎教知识">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">中医视角下的胎教知识</h3>
+                        <p class="course-desc">从中医角度讲解胎教的原理和方法</p>
+                        <div class="course-meta">
+                            <div class="course-author">王医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 6.7万</span>
+                                <span><i class="fas fa-clock"></i> 40分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 孕产妇">
+                    <div class="course-img">
+                        <img src="哺乳期中医养生与饮食.avif" alt="哺乳期养生">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">哺乳期中医养生与饮食</h3>
+                        <p class="course-desc">哺乳期的中医调理和催乳食谱</p>
+                        <div class="course-meta">
+                            <div class="course-author">陈营养师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 7.9万</span>
+                                <span><i class="fas fa-clock"></i> 42分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 中老年课程 -->
+                <div class="course-card" data-category="全部课程 专题系列 中老年">
+                    <div class="course-img">
+                        <img src="中老年体质调理与养生.avif" alt="中老年养生">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">中老年体质调理与养生</h3>
+                        <p class="course-desc">针对中老年体质特点的中医养生方法</p>
+                        <div class="course-meta">
+                            <div class="course-author">赵医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 11.2万</span>
+                                <span><i class="fas fa-clock"></i> 55分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 中老年">
+                    <div class="course-img">
+                        <img src="中老年三高问题的中医管理.avif" alt="三高管理">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">中老年三高问题的中医管理</h3>
+                        <p class="course-desc">高血压、高血脂、高血糖的中医调理与控制</p>
+                        <div class="course-meta">
+                            <div class="course-author">钱医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 9.8万</span>
+                                <span><i class="fas fa-clock"></i> 60分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 中老年">
+                    <div class="course-img">
+                        <img src="中老年关节养护与运动康复.avif" alt="关节养护">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">中老年关节养护与运动康复</h3>
+                        <p class="course-desc">适合中老年人的关节保护和运动康复方法</p>
+                        <div class="course-meta">
+                            <div class="course-author">孙康复师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 8.4万</span>
+                                <span><i class="fas fa-clock"></i> 45分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 中老年">
+                    <div class="course-img">
+                        <img src="中老年心脑血管疾病预防.webp" alt="心脑血管">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">中老年心脑血管疾病预防</h3>
+                        <p class="course-desc">心脑血管疾病的中医预防和日常保健方法</p>
+                        <div class="course-meta">
+                            <div class="course-author">周医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 10.3万</span>
+                                <span><i class="fas fa-clock"></i> 50分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 中老年">
+                    <div class="course-img">
+                        <img src="中老年睡眠质量改善方法.avif" alt="睡眠质量">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">中老年睡眠质量改善方法</h3>
+                        <p class="course-desc">改善中老年睡眠质量的中医调理方法</p>
+                        <div class="course-meta">
+                            <div class="course-author">吴医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 8.7万</span>
+                                <span><i class="fas fa-clock"></i> 35分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="course-card" data-category="全部课程 专题系列 中老年">
+                    <div class="course-img">
+                        <img src="延缓中老年记忆力衰退的方法.avif" alt="记忆力">
+                    </div>
+                    <div class="course-info">
+                        <h3 class="course-title">延缓中老年记忆力衰退的方法</h3>
+                        <p class="course-desc">通过中医方法延缓中老年记忆力衰退</p>
+                        <div class="course-meta">
+                            <div class="course-author">郑医师</div>
+                            <div class="course-stats">
+                                <span><i class="fas fa-play-circle"></i> 7.6万</span>
+                                <span><i class="fas fa-clock"></i> 40分钟</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+   <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">本草慧通</div>
+                <p class="footer-about">
+                    本草慧通致力于将传统中医智慧与现代科技相结合，为用户提供专业、便捷、个性化的中医健康服务。我们汇聚名老中医资源，打造全方位健康管理平台。
+                </p>
+                <p>© 2023 本草慧通 版权所有</p>
+                <p>备案号：京ICP备12345678号-1</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>快捷链接</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 关于我们</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 联系我们</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 用户协议</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 隐私政策</a></li>
+                    <li><a href="#"><i class="fas fa-angle-right"></i> 加入我们</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>关注我们</h3>
+                <div class="contact-item">
+                    <i class="fas fa-phone contact-icon"></i>
+                    <span>客服热线：400-123-4567</span>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    <span>邮箱：service@bencaohuitong.com</span>
+                </div>
+
+                <div class="qrcode-container">
+                    <div class="qrcode">
+                        <div class="qrcode-img">微信公众号</div>
+                        <div class="qrcode-label">扫码关注</div>
+                    </div>
+
+                    <div class="qrcode">
+                        <div class="qrcode-img">小程序码</div>
+                        <div class="qrcode-label">小程序体验</div>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-weixin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-weibo"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-qq"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>本网站提供的内容仅供参考，不能替代专业医疗建议。如有健康问题，请咨询专业医师。</p>
+        </div>
+    </footer>
+    <!-- 引入本草慧通JS -->
+    <script src="bencaohuitong.js"></script>
+</body>
+</html>
